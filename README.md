@@ -97,6 +97,7 @@ Keine davon ist nötig; ohne sie läuft MatBoard allein mit eigenen Konten und o
 | Variable | Bedeutung |
 |---|---|
 | `ConnectionStrings__Default` | Verbindung zu PostgreSQL (Standard im Image: `Host=db;Database=matboard;Username=matboard;Password=matboard`) |
+| `MATBOARD_ADMIN_PASSWORD` | Installation ohne Einrichten: solange es keinen Benutzer gibt, wird beim Start der Administrator `admin@matboard.local` mit diesem Passwort angelegt (mindestens 10 Zeichen); damit ist die Registrierung von Anfang an geschlossen. Mattiverse setzt einen erzeugten Wert. Leer = wie bisher: das erste Konto, das sich registriert, ist Administrator |
 | `MAT_API_KEY` | Schlüssel für die Plattform-API `/api/*` (Header `X-Api-Key`) |
 | `MAT_PUBLIC_URL` | öffentliche Adresse (für geteilte Links und E-Mails); solange sie gesetzt ist, steht sie auf *Administration → System* fest und lässt sich dort und über `/api/configure` nicht ändern – die dort gespeicherte Adresse bleibt und gilt wieder, wenn die Variable wegfällt |
 | `MAT_FRAME_ANCESTORS` | Adressen, die MatBoard in einem Frame zeigen dürfen (Mattiverse), durch Leerzeichen getrennt |
