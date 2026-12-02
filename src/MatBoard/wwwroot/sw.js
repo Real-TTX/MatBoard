@@ -3,7 +3,7 @@
    - Pages come from the network. Without one: the last copy of a board page you opened (so a board can still be shown, its data comes from the
      copy that board-net.js keeps), else the offline page (offline.html) with a button to try again.
    - The live connection (WebSocket), the APIs and every POST are never touched. */
-const VERSION = 'matboard-v2';
+const VERSION = 'matboard-v3';
 const BOARDS = 'mb-pages';
 const SHELL = ['/offline.html', '/js/offline.js', '/matui/matui.css', '/css/app.css', '/favicon.svg', '/img/icon-192.png', '/img/icon-512.png', '/img/logo/matboard-logo.svg', '/img/logo/matboard-logo-dark.svg', '/manifest.webmanifest'];
 const MAX_PAGES = 12;
