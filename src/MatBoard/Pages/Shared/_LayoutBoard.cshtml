@@ -7,7 +7,7 @@
     var themeAttr = user is not null && user.Theme is "light" or "dark" ? $" data-theme=\"{user.Theme}\"" : string.Empty;
 }
 <!DOCTYPE html>
-<html @ClientTexts.RootAttributes() data-app="@Ui.AppId" data-scheme="@(user?.Scheme ?? "standard")" data-user="@(user?.Id.ToString() ?? string.Empty)"@Html.Raw(themeAttr) class="mb-boardpage">
+<html @ClientTexts.RootAttributes() data-app="@Ui.AppId" data-look="airy" data-scheme="@(user?.Scheme ?? "standard")" data-user="@(user?.Id.ToString() ?? string.Empty)"@Html.Raw(themeAttr) class="mb-boardpage">
 <head>
     <meta charset="utf-8" />
     @* a board is a canvas: the page must not zoom or scroll by itself (the board does both), pinch is the board's own *@

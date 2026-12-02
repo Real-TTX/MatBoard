@@ -13,7 +13,7 @@ My boards, Shared with me) and two admin widgets (Boards, Active users) to a she
 
 Stack: ASP.NET Core on **.NET 10**, C#, **Razor Pages**, EF Core + **PostgreSQL**, the **MatUi** toolkit of the sister project MatDesign (`wwwroot/matui`, copied: never edit by hand), plain
 JavaScript, no build step. Docker-first. Web port **3945** (pgAdmin 3946, local Postgres 3947). UI languages: English and German (catalog in `Resources/Texts/*.json`). Accent: yellow `#ffc21f`
-(text on it is near black: `--mat-app-on-accent`).
+(text on it is near black: `--mat-app-on-accent`). The look is `airy` (`data-look="airy"` on `<html>` in every layout, MatDesign rule COLOR-12).
 
 ## Build / run / test
 
