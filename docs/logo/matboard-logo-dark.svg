@@ -1,6 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 40" width="152" height="40" role="img" aria-label="MatBoard">
-  <rect x="2" y="2" width="36" height="36" rx="8" fill="#FFC21F"/>
-  <g transform="rotate(-8 15 16)"><rect x="7" y="8" width="15" height="15" rx="2.2" fill="#FFFFFF"/></g>
-  <g transform="rotate(7 27 27)"><rect x="18" y="17" width="15" height="15" rx="2.2" fill="#1D1600"/></g>
+  <svg x="2" y="2" width="36" height="36" viewBox="16 16 224 224">
+    <defs>
+    <linearGradient id="mk-tile" x1="0" y1="0" x2="0.55" y2="1">
+    <stop offset="0" stop-color="#D69710"/>
+    <stop offset="1" stop-color="#84630C"/>
+    </linearGradient>
+    <linearGradient id="mk-paper" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#FAEFDA"/>
+    </linearGradient>
+    <filter id="mk-lift" x="-25%" y="-25%" width="150%" height="160%">
+    <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#3C2B01" flood-opacity="0.4"/>
+    </filter>
+    </defs>
+    <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#mk-tile)"/>
+    <rect x="50" y="54" width="74" height="74" rx="14" fill="#FFFFFF" fill-opacity="0.4" transform="rotate(-8 87 91)"/>
+    <path d="M88 134Q88 166 106 166" fill="none" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="9" stroke-linecap="round"/>
+    <g transform="rotate(5 154 150)">
+    <rect x="106" y="102" width="96" height="96" rx="16" fill="url(#mk-paper)" filter="url(#mk-lift)"/>
+    <rect x="124" y="124" width="60" height="10" rx="5" fill="#634800" fill-opacity="0.72"/>
+    <rect x="124" y="144" width="48" height="10" rx="5" fill="#634800" fill-opacity="0.4"/>
+    <rect x="124" y="164" width="54" height="10" rx="5" fill="#634800" fill-opacity="0.4"/>
+    </g>
+  </svg>
   <text x="46" y="28.5" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#F5F4F1">Mat<tspan fill="#E5A200">Board</tspan></text>
 </svg>
