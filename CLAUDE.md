@@ -22,7 +22,7 @@ JavaScript, no build step. Docker-first. Web port **3945** (pgAdmin 3946, local 
   `Host=localhost;Port=3947;Username=matboard;Password=matboard;Database=postgres` while the local stack runs); each test creates, migrates and drops a database of its own (this tests the migrations too).
   Without the variable those tests are skipped. `TextCatalogTests` checks that every text key of the code exists in English and German.
 - **Run / test the app: always rebuild the container** (`./scripts/redeploy.ps1`, `-Clean` for empty volumes). CSS, JS and cshtml are baked into the image.
-- **Real tests are end to end in a browser** (Playwright with the installed Edge, see the `screenshots` skill). Look at the screenshot, check 390 px and dark mode for every new page.
+- **Real tests are end to end in a browser** (Playwright's own headless shell, see the `screenshots` skill). Look at the screenshot, check 390 px and dark mode for every new page.
 - **Migrations:** `dotnet ef migrations add <Name> -p src/MatBoard -o Data/Migrations` (local tool in `dotnet-tools.json`; a design-time factory exists). Applied at start-up.
 - Write files with the editor tools, not with shell heredocs that contain apostrophes.
 
